@@ -1,0 +1,6 @@
+{
+  "name": "SmartCard AI",
+  "description": "AI-powered physical card scanner and digitizer supporting 15+ card types with ML Kit OCR, Gemini AI extraction, and cloud sync.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
